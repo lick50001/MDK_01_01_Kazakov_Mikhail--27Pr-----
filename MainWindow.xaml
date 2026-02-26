@@ -7,6 +7,11 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        
+        <Button Content="Button" HorizontalAlignment="Left" Margin="612,10,0,0" VerticalAlignment="Top" Width="56"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="673,10,0,0" VerticalAlignment="Top" Width="56"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="734,10,0,0" VerticalAlignment="Top" Width="56"/>
+        <TabControl Margin="0,35,0,0">
+        </TabControl>
+
     </Grid>
 </Window>
