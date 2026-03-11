@@ -1,0 +1,25 @@
+﻿<Page x:Class="Kino.Pages.EditPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Kino.Pages"
+      mc:Ignorable="d" 
+               d:DesignHeight="450" d:DesignWidth="300" Background="AntiqueWhite">
+    <Grid>
+        <StackPanel Orientation="Vertical" Margin="15">
+            <TextBlock Text="Название:" />
+            <TextBox x:Name="Name" Height="25" Margin="0 10 0 20"/>
+
+            <TextBlock Text="Название:"/>
+            <TextBox x:Name="Count_Zal" Height="25" Margin="0 10 0 20"/>
+
+            <TextBlock Text="Название:"/>
+            <TextBox x:Name="Count_Places" Height="25" Margin="0 10 0 0"/>
+        </StackPanel>
+
+        <StackPanel VerticalAlignment="Bottom" Margin="15">
+            <Button Height="25" Width="175" Content="Сохранить"/>
+        </StackPanel>
+    </Grid>
+</Page>

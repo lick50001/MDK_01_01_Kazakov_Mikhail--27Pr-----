@@ -9,8 +9,8 @@ namespace Kino.Classes
 {
     public class Connection
     {
-        public readonly string config = "server=localhost;uid=root;pwd=;database=Kino;";
-        public MySqlConnection MyConn()
+        public static readonly string config = "server=localhost;uid=root;pwd=;database=Kino;";
+        public static MySqlConnection OpenConnection()
         {
             MySqlConnection conn = new MySqlConnection(config);
             conn.Open();    
@@ -18,12 +18,12 @@ namespace Kino.Classes
             return conn;
         }
 
-        public MySqlDataReader Query(string Cmd, MySqlConnection conn) {
+        public static MySqlDataReader Query(string Cmd, MySqlConnection conn) {
             MySqlCommand cmd = new MySqlCommand(Cmd, conn);
             return cmd.ExecuteReader();
         }
 
-        public void MyClose(MySqlConnection conn)
+        public static void CloseConnection(MySqlConnection conn)
         {
             conn.Close();
             MySqlConnection.ClearPool(conn);

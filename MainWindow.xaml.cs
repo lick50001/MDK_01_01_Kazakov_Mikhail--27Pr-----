@@ -1,4 +1,6 @@
-﻿using System;
+﻿using Kino.Classes;
+using Kino.Pages;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -20,9 +22,18 @@ namespace Kino
     /// </summary>
     public partial class MainWindow : Window
     {
+        public Kinoter kin = new Kinoter();
         public MainWindow()
         {
             InitializeComponent();
+            OpenPages(kin);
+
+            new KinoterContext(0, "Kupish", 15, 2250).Add();
+        }
+
+        public void OpenPages(Page page)
+        {
+            frame.Navigate(page);
         }
     }
 }
