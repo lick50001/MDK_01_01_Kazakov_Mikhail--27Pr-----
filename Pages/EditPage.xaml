@@ -19,7 +19,7 @@
         </StackPanel>
 
         <StackPanel VerticalAlignment="Bottom" Margin="15">
-            <Button Height="25" Width="175" Content="Сохранить"/>
+            <Button Click="SaveButton_Click" Height="25" Width="175" Content="Сохранить"/>
         </StackPanel>
     </Grid>
 </Page>

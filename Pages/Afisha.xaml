@@ -4,11 +4,28 @@
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:Kino.Pages"
-      mc:Ignorable="d" 
-      d:DesignHeight="450" d:DesignWidth="800"
-      Title="Afisha">
+        mc:Ignorable="d" 
+  d:DesignHeight="450" d:DesignWidth="800"
+  Title="Kinoter" Background="AntiqueWhite">
 
     <Grid>
-        
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <Button Click="GoKinoter" Content="Кинотеатры" Width="75" HorizontalAlignment="Left" Margin="15"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Right" Margin="10">
+            <Button Content="Добавить" Width="75" Margin="5" Click="AddButton_Click"/>
+            <Button Content="Изменить" Width="75" Margin="5" Click="EditButton_Click"/>
+            <Button Content="Удалить" Width="75" Margin="5" Click="DeleteButton_Click"/>
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" Margin="10" VerticalScrollBarVisibility="Auto">
+            <StackPanel x:Name="Parent" Orientation="Vertical"/>
+        </ScrollViewer>
     </Grid>
 </Page>

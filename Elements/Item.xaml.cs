@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Kino.Classes;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -20,9 +21,19 @@ namespace Kino.Elements
     /// </summary>
     public partial class Item : UserControl
     {
+        public KinoterContext Context { get; set; }
         public Item()
         {
             InitializeComponent();
+        }
+        public Item(KinoterContext kinoterCont)
+        {
+            InitializeComponent();
+            this.Context = kinoterCont;
+
+            tb_Name.Text = kinoterCont.name;
+            tb_Count_Zal.Text = kinoterCont.count_zal.ToString();
+            tb_Count_Places.Text = kinoterCont.count.ToString();
         }
 
         public void SetSelected(bool isSelected)

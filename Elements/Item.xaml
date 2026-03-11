@@ -14,18 +14,18 @@
                 <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
 
-            <StackPanel Orientation="Vertical" Grid.Column="0" Margin="15">
-                <TextBlock Text="Название" Margin="0 0 0 10"/>
+            <StackPanel Orientation="Vertical" Grid.Column="0" Margin="15" >
+                <TextBlock Text="Название" Margin="0 0 0 10" FontWeight="SemiBold"/>
                 <TextBlock x:Name="tb_Name" Text="Колхозник"/>
             </StackPanel>
 
             <StackPanel Orientation="Vertical" Grid.Column="1" Margin="15">
-                <TextBlock Text="Количество залов" Margin="0 0 0 10"/>
+                <TextBlock Text="Количество залов" Margin="0 0 0 10" FontWeight="SemiBold"/>
                 <TextBlock x:Name="tb_Count_Zal" Text="8"/>
             </StackPanel>
 
             <StackPanel Orientation="Vertical" Grid.Column="2" Margin="15">
-                <TextBlock Text="Количество мест" Margin="0 0 0 10"/>
+                <TextBlock Text="Количество мест" Margin="0 0 0 10" FontWeight="SemiBold"/>
                 <TextBlock x:Name="tb_Count_Places" Text="1500"/>
             </StackPanel>
         </Grid>

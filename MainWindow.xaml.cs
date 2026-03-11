@@ -1,4 +1,5 @@
 ﻿using Kino.Classes;
+using Kino.Classes.Common;
 using Kino.Pages;
 using System;
 using System.Collections.Generic;
@@ -27,8 +28,6 @@ namespace Kino
         {
             InitializeComponent();
             OpenPages(kin);
-
-            new KinoterContext(0, "Kupish", 15, 2250).Add();
         }
 
         public void OpenPages(Page page)

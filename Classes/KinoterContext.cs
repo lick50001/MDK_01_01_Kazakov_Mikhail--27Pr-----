@@ -13,9 +13,9 @@ namespace Kino.Classes
 {
     public class KinoterContext:kinoter
     {
-         public KinoterContext(int Id, string Name, int CountZal, int CountPlaces) : base(Id, Name, CountZal, CountPlaces) { }
+        public KinoterContext(int Id, string Name, int CountZal, int CountPlaces) : base(Id, Name, CountZal, CountPlaces) { }
 
-        public List<KinoterContext> Select()
+        public static List<KinoterContext> Select()
         {
             List<KinoterContext> AllKinoter = new List<KinoterContext>();
 
@@ -32,7 +32,7 @@ namespace Kino.Classes
 
             Connection.CloseConnection(conn);
 
-            return new List<KinoterContext>();
+            return AllKinoter;
         }
 
         public void Add()
